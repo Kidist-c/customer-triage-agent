@@ -1,3 +1,4 @@
+from triage.classifier import classify
 from triage.state import TriageState
 
 
@@ -7,8 +8,9 @@ def intake(state: TriageState) -> dict:
 
 
 def triage_agent(state: TriageState) -> dict:
-    # Temporary: real classification comes in Phase 3
-    return {"category": "billing", "history": ["triage:billing"]}
+    result = classify(state["message"])
+    note = f"triage:{'+'.join(result['categories'])}:{result['urgency']}"
+    return {**result, "history": [note]}
 
 
 def synthesize(state: TriageState) -> dict:
