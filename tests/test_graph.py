@@ -4,7 +4,7 @@ from triage.graph import build_graph
 
 
 def run(message, **extra):
-    return build_graph().invoke({"message": message, **extra})
+    return build_graph().invoke({"customer_id": "C001", "message": message, **extra})
 
 
 def agents_used(state):

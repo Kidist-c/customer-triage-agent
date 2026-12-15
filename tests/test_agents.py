@@ -5,7 +5,7 @@ from triage.agents import MODULES
 
 def run(agent, strategy=0, **extra):
     state = {"plan": [{"agent": agent, "strategy": strategy}], "category": agent,
-             "message": "the app crashes", **extra}
+             "message": "the app crashes", "customer_id": "C001", **extra}
     node = getattr(MODULES[agent], f"{agent}_agent")
     return node(state)["findings"][0]
 

@@ -1,8 +1,9 @@
+from triage import db
 from triage.agents.base import run_step
 
 
 def escalate(state):
-    # Phase 6: also open a ticket in SQLite
+    db.open_ticket(state.get("inquiry_id", "none"), "complaint", "high")
     return "ok", "We are sorry. Your complaint has been escalated to a senior agent."
 
 
