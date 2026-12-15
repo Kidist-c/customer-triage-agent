@@ -11,7 +11,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 293.31809999985126,
+      "ms": 351.7532000000756,
       "path": [
         "intake",
         "triage",
@@ -33,7 +33,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 3.9906000001792563,
+      "ms": 5.301899999722082,
       "path": [
         "intake",
         "triage",
@@ -55,7 +55,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 5.970000000161235,
+      "ms": 4.078499999650376,
       "path": [
         "intake",
         "triage",
@@ -77,7 +77,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 15.190000000075088,
+      "ms": 9.234300000116491,
       "path": [
         "intake",
         "triage",
@@ -99,7 +99,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 4.327800000282878,
+      "ms": 4.268000000138272,
       "path": [
         "intake",
         "triage",
@@ -121,7 +121,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 3.0271999999058608,
+      "ms": 3.1217999999171298,
       "path": [
         "intake",
         "triage",
@@ -143,7 +143,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 3.356299999722978,
+      "ms": 3.459500000190019,
       "path": [
         "intake",
         "triage",
@@ -165,7 +165,7 @@
       "content": true,
       "passed": true,
       "nodes": 12,
-      "ms": 9.711499999866646,
+      "ms": 9.741500000018277,
       "path": [
         "intake",
         "triage",
@@ -192,7 +192,7 @@
       "content": true,
       "passed": true,
       "nodes": 9,
-      "ms": 7.402700000056939,
+      "ms": 7.42790000003879,
       "path": [
         "intake",
         "triage",
@@ -216,7 +216,7 @@
       "content": true,
       "passed": true,
       "nodes": 9,
-      "ms": 13.449900000068737,
+      "ms": 12.120800000047893,
       "path": [
         "intake",
         "triage",
@@ -240,7 +240,7 @@
       "content": true,
       "passed": true,
       "nodes": 9,
-      "ms": 7.292100000086066,
+      "ms": 6.996000000071945,
       "path": [
         "intake",
         "triage",
@@ -264,7 +264,7 @@
       "content": true,
       "passed": true,
       "nodes": 13,
-      "ms": 8.933900000101858,
+      "ms": 9.778799999821786,
       "path": [
         "intake",
         "triage",
@@ -292,7 +292,7 @@
       "content": true,
       "passed": true,
       "nodes": 10,
-      "ms": 4.1714000003594265,
+      "ms": 3.705699999954959,
       "path": [
         "intake",
         "triage",
@@ -317,7 +317,7 @@
       "content": true,
       "passed": true,
       "nodes": 17,
-      "ms": 11.518600000272272,
+      "ms": 10.405800000171439,
       "path": [
         "intake",
         "triage",
@@ -336,6 +336,288 @@
         "replan",
         "synthesize",
         "save_memory"
+      ]
+    }
+  ],
+  "fixed": [
+    {
+      "id": "N1",
+      "type": "normal",
+      "handled": true,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": true,
+      "passed": true,
+      "nodes": 5,
+      "ms": 6.59300000006624,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "billing",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "N2",
+      "type": "normal",
+      "handled": true,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": true,
+      "passed": true,
+      "nodes": 5,
+      "ms": 2.8873000001112814,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "technical",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "N3",
+      "type": "normal",
+      "handled": true,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": true,
+      "passed": true,
+      "nodes": 5,
+      "ms": 2.50899999991816,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "general",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "N4",
+      "type": "normal",
+      "handled": true,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": true,
+      "passed": true,
+      "nodes": 5,
+      "ms": 5.594599999767524,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "complaint",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "N5",
+      "type": "normal",
+      "handled": true,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": true,
+      "passed": true,
+      "nodes": 5,
+      "ms": 2.2214999999050633,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "shipping",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "A1",
+      "type": "ambiguous",
+      "handled": true,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": true,
+      "passed": true,
+      "nodes": 5,
+      "ms": 1.9548000000213506,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "general",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "A2",
+      "type": "ambiguous",
+      "handled": true,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": true,
+      "passed": true,
+      "nodes": 5,
+      "ms": 2.4174000000130036,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "general",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "M1",
+      "type": "multi_intent",
+      "handled": false,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": true,
+      "passed": false,
+      "nodes": 5,
+      "ms": 6.583599999885337,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "billing",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "M2",
+      "type": "multi_intent",
+      "handled": false,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": true,
+      "passed": false,
+      "nodes": 5,
+      "ms": 2.2449999996752013,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "technical",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "U1",
+      "type": "urgent",
+      "handled": false,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": false,
+      "content": false,
+      "passed": false,
+      "nodes": 5,
+      "ms": 6.068899999718269,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "billing",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "U2",
+      "type": "urgent",
+      "handled": true,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": false,
+      "content": false,
+      "passed": false,
+      "nodes": 5,
+      "ms": 2.791999999772088,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "general",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "F1",
+      "type": "failure",
+      "handled": false,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": false,
+      "passed": false,
+      "nodes": 5,
+      "ms": 2.86099999993894,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "billing",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "R1",
+      "type": "replan",
+      "handled": false,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": true,
+      "content": false,
+      "passed": false,
+      "nodes": 5,
+      "ms": 2.5038999997377687,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "technical",
+        "synthesize"
+      ]
+    },
+    {
+      "id": "R2",
+      "type": "replan",
+      "handled": false,
+      "primary": true,
+      "all_intents": true,
+      "urgency": true,
+      "action": false,
+      "content": false,
+      "passed": false,
+      "nodes": 5,
+      "ms": 2.4870000002010784,
+      "path": [
+        "intake",
+        "triage",
+        "route",
+        "billing",
+        "synthesize"
       ]
     }
   ]

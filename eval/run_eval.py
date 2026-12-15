@@ -9,7 +9,8 @@ tmp = tempfile.mkdtemp()                      # never touch the real data
 os.environ["TRIAGE_DB"] = f"{tmp}/ops.db"
 os.environ["TRIAGE_MEMORY"] = f"{tmp}/memory.metta"
 
-from triage import db                         # noqa: E402  (after the env vars)
+from triage import db  
+from triage.baseline import build_baseline                           # noqa: E402  (after the env vars)
 from triage.graph import build_graph          # noqa: E402
 
 CASES = json.loads(Path("eval/cases.json").read_text(encoding="utf-8"))
@@ -59,11 +60,13 @@ def summary(rows):
 
 if __name__ == "__main__":
     db.init_db()
-    rows = evaluate(build_graph(), "agent")
-    for r in rows:
-        print(("PASS" if r["passed"] else "FAIL"), r["id"], r["type"], " > ".join(r["path"]))
-    print()
-    for key, value in summary(rows).items():
-        print(f"{key:12} {value}")
-    Path("eval/results.json").write_text(json.dumps({"agent": rows}, indent=2),
+    results = {"agent": evaluate(build_graph(), "agent"),
+               "fixed": evaluate(build_baseline(), "fixed")}
+    a, f = summary(results["agent"]), summary(results["fixed"])
+    print("| metric | multi-agent | fixed workflow |\n|---|---|---|")
+    for key in a:
+        print(f"| {key} | {a[key]} | {f[key]} |")
+    for name, rows in results.items():
+        print(name, "failed:", [r["id"] for r in rows if not r["passed"]])
+    Path("eval/results.json").write_text(json.dumps(results, indent=2),
                                          encoding="utf-8")
