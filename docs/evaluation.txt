@@ -1,0 +1,14 @@
+| metric | multi-agent | fixed workflow |
+|---|---|---|
+| primary | 14/14 | 14/14 |
+| all_intents | 14/14 | 14/14 |
+| urgency | 14/14 | 14/14 |
+| handled | 14/14 | 8/14 |
+| action | 14/14 | 11/14 |
+| content | 14/14 | 9/14 |
+| passed | 14/14 | 7/14 |
+| recovery | 3/3 | 0/3 |
+| mean_nodes | 9.1 | 5 |
+| median_ms | 5.5 | 1.9 |
+agent failed: []
+fixed failed: ['M1', 'M2', 'U1', 'U2', 'F1', 'R1', 'R2']

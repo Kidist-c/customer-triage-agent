@@ -1,0 +1,45 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	intake(intake)
+	triage(triage)
+	supervisor(supervisor)
+	replan(replan)
+	synthesize(synthesize)
+	save_memory(save_memory)
+	billing(billing)
+	technical(technical)
+	general(general)
+	complaint(complaint)
+	shipping(shipping)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> intake;
+	billing --> supervisor;
+	complaint --> supervisor;
+	general --> supervisor;
+	intake --> triage;
+	replan -.-> billing;
+	replan -.-> complaint;
+	replan -.-> general;
+	replan -.-> shipping;
+	replan -.-> synthesize;
+	replan -.-> technical;
+	shipping --> supervisor;
+	supervisor -.-> billing;
+	supervisor -.-> complaint;
+	supervisor -.-> general;
+	supervisor -.-> replan;
+	supervisor -.-> shipping;
+	supervisor -.-> synthesize;
+	supervisor -.-> technical;
+	synthesize --> save_memory;
+	technical --> supervisor;
+	triage --> supervisor;
+	save_memory --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

@@ -1,0 +1,58 @@
+thread: demo1
+  node: intake
+  node: triage
+  node: supervisor
+  node: billing
+  node: supervisor
+  node: synthesize
+  node: save_memory
+category: billing | all: ['billing'] | urgency: normal
+action: auto_reply
+response: We found a duplicate charge. Duplicate charges are refunded within 5 working days.
+
+thread: demo2
+  node: intake
+  node: triage
+  node: supervisor
+  node: technical
+  node: supervisor
+  node: billing
+  node: supervisor
+  node: synthesize
+  node: save_memory
+category: technical | all: ['technical', 'billing'] | urgency: normal
+action: auto_reply
+response: Reset your password from the sign-in screen. We found a duplicate charge. Duplicate charges are refunded within 5 working days.
+
+thread: demo3
+  node: intake
+  node: triage
+  node: supervisor
+  node: complaint
+  node: supervisor
+  node: synthesize
+  node: save_memory
+category: complaint | all: ['complaint'] | urgency: high
+action: escalate_to_human
+response: We are sorry. Your complaint has been escalated to a senior agent.
+
+thread: demo4
+  node: intake
+  node: triage
+  node: supervisor
+  node: general
+  node: supervisor
+  node: synthesize
+  node: save_memory
+category: unclear | all: ['unclear'] | urgency: normal
+action: ask_clarification
+response: Could you tell us more? Is this about billing, the app, delivery or something else?
+
+thread: demo5
+  node: billing
+  node: supervisor
+  node: synthesize
+  node: save_memory
+category: billing | all: ['billing'] | urgency: normal
+action: auto_reply
+response: We can see you have contacted us about this before. We found a duplicate charge. Duplicate charges are refunded within 5 working days.

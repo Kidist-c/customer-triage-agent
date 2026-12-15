@@ -11,7 +11,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 351.7532000000756,
+      "ms": 296.30249999991065,
       "path": [
         "intake",
         "triage",
@@ -33,7 +33,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 5.301899999722082,
+      "ms": 3.0527999997502775,
       "path": [
         "intake",
         "triage",
@@ -55,7 +55,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 4.078499999650376,
+      "ms": 2.9239000000416127,
       "path": [
         "intake",
         "triage",
@@ -77,7 +77,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 9.234300000116491,
+      "ms": 5.388800000218907,
       "path": [
         "intake",
         "triage",
@@ -99,7 +99,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 4.268000000138272,
+      "ms": 2.8807999997297884,
       "path": [
         "intake",
         "triage",
@@ -121,7 +121,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 3.1217999999171298,
+      "ms": 2.6617000003170688,
       "path": [
         "intake",
         "triage",
@@ -143,7 +143,7 @@
       "content": true,
       "passed": true,
       "nodes": 7,
-      "ms": 3.459500000190019,
+      "ms": 2.5244000003112887,
       "path": [
         "intake",
         "triage",
@@ -165,7 +165,7 @@
       "content": true,
       "passed": true,
       "nodes": 12,
-      "ms": 9.741500000018277,
+      "ms": 7.3310000002493325,
       "path": [
         "intake",
         "triage",
@@ -192,7 +192,7 @@
       "content": true,
       "passed": true,
       "nodes": 9,
-      "ms": 7.42790000003879,
+      "ms": 5.6514000002607645,
       "path": [
         "intake",
         "triage",
@@ -216,7 +216,7 @@
       "content": true,
       "passed": true,
       "nodes": 9,
-      "ms": 12.120800000047893,
+      "ms": 8.16050000003088,
       "path": [
         "intake",
         "triage",
@@ -240,7 +240,7 @@
       "content": true,
       "passed": true,
       "nodes": 9,
-      "ms": 6.996000000071945,
+      "ms": 6.057699999928445,
       "path": [
         "intake",
         "triage",
@@ -264,7 +264,7 @@
       "content": true,
       "passed": true,
       "nodes": 13,
-      "ms": 9.778799999821786,
+      "ms": 5.920199999764009,
       "path": [
         "intake",
         "triage",
@@ -292,7 +292,7 @@
       "content": true,
       "passed": true,
       "nodes": 10,
-      "ms": 3.705699999954959,
+      "ms": 3.9329999999608845,
       "path": [
         "intake",
         "triage",
@@ -317,7 +317,7 @@
       "content": true,
       "passed": true,
       "nodes": 17,
-      "ms": 10.405800000171439,
+      "ms": 8.259299999735958,
       "path": [
         "intake",
         "triage",
@@ -351,7 +351,7 @@
       "content": true,
       "passed": true,
       "nodes": 5,
-      "ms": 6.59300000006624,
+      "ms": 5.251899999620946,
       "path": [
         "intake",
         "triage",
@@ -371,7 +371,7 @@
       "content": true,
       "passed": true,
       "nodes": 5,
-      "ms": 2.8873000001112814,
+      "ms": 2.0681000000877248,
       "path": [
         "intake",
         "triage",
@@ -391,7 +391,7 @@
       "content": true,
       "passed": true,
       "nodes": 5,
-      "ms": 2.50899999991816,
+      "ms": 1.871200000095996,
       "path": [
         "intake",
         "triage",
@@ -411,7 +411,7 @@
       "content": true,
       "passed": true,
       "nodes": 5,
-      "ms": 5.594599999767524,
+      "ms": 4.520200000115437,
       "path": [
         "intake",
         "triage",
@@ -431,7 +431,7 @@
       "content": true,
       "passed": true,
       "nodes": 5,
-      "ms": 2.2214999999050633,
+      "ms": 1.9488000002638728,
       "path": [
         "intake",
         "triage",
@@ -451,7 +451,7 @@
       "content": true,
       "passed": true,
       "nodes": 5,
-      "ms": 1.9548000000213506,
+      "ms": 1.6826999999466352,
       "path": [
         "intake",
         "triage",
@@ -471,7 +471,7 @@
       "content": true,
       "passed": true,
       "nodes": 5,
-      "ms": 2.4174000000130036,
+      "ms": 1.7648000002736808,
       "path": [
         "intake",
         "triage",
@@ -491,7 +491,7 @@
       "content": true,
       "passed": false,
       "nodes": 5,
-      "ms": 6.583599999885337,
+      "ms": 4.951899999923626,
       "path": [
         "intake",
         "triage",
@@ -511,7 +511,7 @@
       "content": true,
       "passed": false,
       "nodes": 5,
-      "ms": 2.2449999996752013,
+      "ms": 1.9304000002193789,
       "path": [
         "intake",
         "triage",
@@ -531,7 +531,7 @@
       "content": false,
       "passed": false,
       "nodes": 5,
-      "ms": 6.068899999718269,
+      "ms": 4.114599999866186,
       "path": [
         "intake",
         "triage",
@@ -551,7 +551,7 @@
       "content": false,
       "passed": false,
       "nodes": 5,
-      "ms": 2.791999999772088,
+      "ms": 1.7508999999336083,
       "path": [
         "intake",
         "triage",
@@ -571,7 +571,7 @@
       "content": false,
       "passed": false,
       "nodes": 5,
-      "ms": 2.86099999993894,
+      "ms": 1.6764999995757535,
       "path": [
         "intake",
         "triage",
@@ -591,7 +591,7 @@
       "content": false,
       "passed": false,
       "nodes": 5,
-      "ms": 2.5038999997377687,
+      "ms": 1.7192000000250118,
       "path": [
         "intake",
         "triage",
@@ -611,7 +611,7 @@
       "content": false,
       "passed": false,
       "nodes": 5,
-      "ms": 2.4870000002010784,
+      "ms": 2.045899999757239,
       "path": [
         "intake",
         "triage",
