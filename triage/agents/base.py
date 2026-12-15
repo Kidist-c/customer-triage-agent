@@ -1,4 +1,5 @@
 """A specialist is an ordered list of strategies. Each returns (status, text)."""
+import os
 from triage.state import TriageState
 
 
@@ -15,6 +16,8 @@ def check_fault(state: TriageState, tool: str) -> str | None:
 
 
 def run_step(state: TriageState, agent: str, strategies: list) -> dict:
+    if os.environ.get("CRASH_AT") == agent:
+        os._exit(1)                           # demo: kill the process mid-run
     step = state["plan"][0]
     name, func = strategies[step["strategy"]]
     try:

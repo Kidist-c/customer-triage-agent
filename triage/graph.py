@@ -6,7 +6,7 @@ from triage.state import TriageState
 from triage.supervisor import intake, save_memory, supervisor, synthesize, triage_agent
 
 
-def build_graph():
+def build_graph(checkpointer=None):
     g = StateGraph(TriageState)
     g.add_node("intake", intake)
     g.add_node("triage", triage_agent)
@@ -26,4 +26,4 @@ def build_graph():
     g.add_conditional_edges("replan", lambda s: s["next_step"], [*MODULES, "synthesize"])
     g.add_edge("synthesize", "save_memory")
     g.add_edge("save_memory", END)
-    return g.compile()
+    return g.compile(checkpointer=checkpointer)
