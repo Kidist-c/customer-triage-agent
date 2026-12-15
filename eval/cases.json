@@ -1,0 +1,16 @@
+[
+ {"id":"N1","type":"normal","message":"I was charged twice this month","categories":["billing"],"urgency":"normal","action":"auto_reply","must_include":"duplicate charge"},
+ {"id":"N2","type":"normal","message":"The app crashes when I open it","categories":["technical"],"urgency":"normal","action":"auto_reply","must_include":"Update the app"},
+ {"id":"N3","type":"normal","message":"What are your opening hours?","categories":["general"],"urgency":"normal","action":"auto_reply","must_include":"Monday"},
+ {"id":"N4","type":"normal","message":"This is unacceptable, worst service ever","categories":["complaint"],"urgency":"normal","action":"escalate_to_human","must_include":"escalated"},
+ {"id":"N5","type":"normal","message":"Where is my parcel?","categories":["shipping"],"urgency":"normal","action":"auto_reply","must_include":"3 to 5"},
+ {"id":"A1","type":"ambiguous","message":"Help, it is not working","categories":["unclear"],"urgency":"normal","action":"ask_clarification","must_include":"tell us more"},
+ {"id":"A2","type":"ambiguous","message":"Something is wrong with my account","categories":["unclear"],"urgency":"normal","action":"ask_clarification","must_include":"tell us more"},
+ {"id":"M1","type":"multi_intent","message":"My refund failed with an error","categories":["billing","technical"],"urgency":"normal","action":"auto_reply","must_include":"duplicate charge"},
+ {"id":"M2","type":"multi_intent","message":"I can't log in to pay my invoice","categories":["technical","billing"],"urgency":"normal","action":"auto_reply","must_include":"Reset your password"},
+ {"id":"U1","type":"urgent","message":"URGENT: I was charged twice and this is unacceptable","categories":["billing","complaint"],"urgency":"high","action":"escalate_to_human","must_include":"escalated"},
+ {"id":"U2","type":"urgent","message":"My account was hacked, act immediately","categories":["unclear"],"urgency":"high","action":"escalate_to_human","must_include":"escalated"},
+ {"id":"F1","type":"failure","message":"I was charged twice this month","faults":{"billing.ledger":"error"},"categories":["billing"],"urgency":"normal","action":"auto_reply","must_include":"a person will"},
+ {"id":"R1","type":"replan","message":"The app crashes when I open it","faults":{"technical.known_issue":"empty"},"categories":["technical"],"urgency":"normal","action":"auto_reply","must_include":"screenshot"},
+ {"id":"R2","type":"replan","message":"I was charged twice this month","faults":{"billing.ledger":"error","billing.policy":"error"},"categories":["billing"],"urgency":"normal","action":"escalate_to_human","must_include":"human colleague"}
+]
