@@ -1,0 +1,5 @@
+(policy billing "Duplicate charges are refunded within 5 working days.")
+(policy shipping "Standard delivery takes 3 to 5 working days.")
+(faq general "We are open Monday to Friday, 08:30 to 17:30.")
+(known-issue crash "Update the app to the latest version, then restart your phone.")
+(known-issue login "Reset your password from the sign-in screen.")
