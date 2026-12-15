@@ -50,13 +50,6 @@ run can resume from the last completed step.
 | Operational data | SQLite | payments, tickets |
 | Checkpoints | SQLite (LangGraph) | crash recovery |
 
-| Part | Technology | Purpose |
-|---|---|---|
-| Orchestration | LangGraph | state, conditional routing, checkpoints |
-| Long-term memory | PeTTa AtomSpace | policies, FAQs, customer history |
-| Operational data | SQLite | payments, tickets |
-| Checkpoints | SQLite (LangGraph) | crash recovery |
-
 ## Bonus requirements
 1. **AtomSpace memory:** `triage/memory.py`; facts survive restarts. Test: `tests/test_memory.py`
 2. **Multi-agent:** Supervisor plus five specialists. Test: `tests/test_graph.py`
