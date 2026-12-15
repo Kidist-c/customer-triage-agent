@@ -24,3 +24,11 @@ def test_history_reloads_in_a_new_process():
         env={**os.environ, "TRIAGE_MEMORY": str(memory.SAVED)},
         capture_output=True, text=True, check=True).stdout
     assert "crash on start" in out
+
+def test_second_contact_uses_history(tmp_path):
+    from triage.graph import build_graph
+    who = tmp_path.name        # memory is shared by all tests in one run
+    ask = {"customer_id": who, "message": "Where is my parcel?"}
+    first = build_graph().invoke(ask)["response"]
+    second = build_graph().invoke(ask)["response"]
+    assert "before" not in first and "before" in second

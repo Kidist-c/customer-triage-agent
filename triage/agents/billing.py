@@ -1,3 +1,4 @@
+from triage import memory
 from triage.agents.base import run_step
 
 
@@ -7,8 +8,10 @@ def ledger(state):
 
 
 def policy_only(state):
-    # Phase 5: read the policy from PeTTa
-    return "ok", "We could not check your account automatically, so a person will."
+    facts = memory.recall("policy", "billing")
+    if not facts:
+        return "empty", ""
+    return "ok", "We could not check your account automatically, so a person will. " + facts[0]
 
 
 STRATEGIES = [("ledger", ledger), ("policy", policy_only)]

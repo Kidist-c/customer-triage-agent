@@ -1,9 +1,10 @@
+from triage import memory
 from triage.agents.base import run_step
 
 
 def delivery_policy(state):
-    # Phase 5: read the policy from PeTTa
-    return "ok", "Standard delivery takes 3 to 5 working days."
+    facts = memory.recall("policy", "shipping")
+    return ("ok", facts[0]) if facts else ("empty", "")
 
 
 STRATEGIES = [("policy", delivery_policy)]

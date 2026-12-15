@@ -1,4 +1,5 @@
 """Supervisor: builds the plan, chooses the next node, writes the reply."""
+from triage import memory
 from triage.classifier import classify
 from triage.state import TriageState
 
@@ -42,6 +43,15 @@ def synthesize(state: TriageState) -> dict:
     else:
         action = "auto_reply"
     parts = [f["text"] for f in done]
+    past = memory.history(state.get("customer_id", ""))
+    if any(n.startswith(state["category"] + ":") for n in past):
+        parts.insert(0, "We can see you have contacted us about this before.")
     if failed:
         parts.append("Part of your request needs a human colleague, who will contact you.")
     return {"action": action, "response": " ".join(parts)}
+
+def save_memory(state: TriageState) -> dict:
+    if state.get("customer_id"):
+        memory.remember_history(state["customer_id"],
+                                f"{state['category']}: {state['message']}")
+    return {}

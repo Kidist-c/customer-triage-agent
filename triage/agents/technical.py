@@ -1,9 +1,12 @@
+from triage import memory
 from triage.agents.base import run_step
 
 
 def known_issue(state):
-    # Phase 5: look up the fix in PeTTa
-    return "ok", "Update the app to the latest version, then restart your phone."
+    text = state["message"].lower()
+    key = "crash" if "crash" in text else "login" if "log" in text or "password" in text else None
+    facts = memory.recall("known-issue", key) if key else []
+    return ("ok", facts[0]) if facts else ("empty", "")
 
 
 def diagnostics(state):

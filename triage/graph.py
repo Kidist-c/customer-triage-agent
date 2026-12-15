@@ -3,7 +3,7 @@ from langgraph.graph import END, START, StateGraph
 from triage.agents import MODULES
 from triage.replanner import replanner
 from triage.state import TriageState
-from triage.supervisor import intake, supervisor, synthesize, triage_agent
+from triage.supervisor import intake, save_memory, supervisor, synthesize, triage_agent
 
 
 def build_graph():
@@ -13,6 +13,7 @@ def build_graph():
     g.add_node("supervisor", supervisor)
     g.add_node("replan", replanner)
     g.add_node("synthesize", synthesize)
+    g.add_node("save_memory", save_memory)
     for name, module in MODULES.items():
         g.add_node(name, getattr(module, f"{name}_agent"))
         g.add_edge(name, "supervisor")        # specialists report back
@@ -23,5 +24,6 @@ def build_graph():
     g.add_conditional_edges("supervisor", lambda s: s["next_step"],
                             [*MODULES, "replan", "synthesize"])
     g.add_conditional_edges("replan", lambda s: s["next_step"], [*MODULES, "synthesize"])
-    g.add_edge("synthesize", END)
+    g.add_edge("synthesize", "save_memory")
+    g.add_edge("save_memory", END)
     return g.compile()
