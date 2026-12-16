@@ -32,3 +32,14 @@ def test_second_contact_uses_history(tmp_path):
     first = build_graph().invoke(ask)["response"]
     second = build_graph().invoke(ask)["response"]
     assert "before" not in first and "before" in second
+
+def test_customer_to_plan_to_refund_days():
+    assert memory.refund_terms("C001") == ("premium", 2)
+    assert memory.refund_terms("C002") == ("standard", 5)
+    assert memory.refund_terms("C999") is None
+
+
+def test_symptom_to_issue_to_fix():
+    assert "Update the app" in memory.known_fix("My app freezes all the time")
+    assert "Reset your password" in memory.known_fix("I can't log in")
+    assert memory.known_fix("hello there") is None

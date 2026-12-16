@@ -7,9 +7,14 @@ def ledger(state):
         return "empty", ""
     if len(rows) != len(set(rows)):
         db.open_ticket(state.get("inquiry_id", "none"), "duplicate_charge", "normal")
-        return "ok", "We found a duplicate charge. " + " ".join(memory.recall("policy", "billing"))
+        terms = memory.refund_terms(state.get("customer_id", ""))
+        if terms:
+            plan, days = terms
+            policy = f"On your {plan} plan, duplicate charges are refunded within {days} working days."
+        else:
+            policy = " ".join(memory.recall("policy", "billing"))
+        return "ok", "We found a duplicate charge. " + policy
     return "ok", "We checked your account and found no duplicate charge."
-
 
 def policy_only(state):
     facts = memory.recall("policy", "billing")

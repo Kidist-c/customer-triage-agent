@@ -24,3 +24,8 @@ def test_repeating_a_run_does_not_duplicate_tickets():
     ask = {"inquiry_id": "T3", "customer_id": "C001", "message": "I was charged twice"}
     build_graph().invoke(ask); build_graph().invoke(ask)
     assert len(tickets()) == 1
+
+def test_refund_time_comes_from_the_customer_plan():
+    out = build_graph().invoke({"inquiry_id": "T4", "customer_id": "C001",
+                                "message": "I was charged twice"})
+    assert "premium plan" in out["response"] and "2 working days" in out["response"]
